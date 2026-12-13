@@ -90,11 +90,6 @@ OCR intelligence, document indexing, token intelligence, project knowledge manag
 - **Planned:** Roadmap item, not yet implemented.
 - **Validated:** Use only when a documented evaluation protocol and evidence support the claim.
 
-## Portfolio publication rules
-
-1. Do not publish client names, client data, customer artefacts, internal reports, credentials, secrets, or private source code without explicit clearance.
-2. Do not transfer or change the visibility of existing repositories as part of this portfolio exercise.
-3. Do not publish datasets, model weights, biometric samples, medical images, or proprietary documents.
 4. Check dependency/model licenses and repository license before claiming reuse or redistribution rights.
 5. Separate PHIE-owned independent engineering from client engagements and commissioned work.
 6. State known limitations and distinguish implemented, experimental, deferred, and planned capabilities.
