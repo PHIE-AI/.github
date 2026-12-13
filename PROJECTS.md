@@ -90,7 +90,3 @@ OCR intelligence, document indexing, token intelligence, project knowledge manag
 - **Planned:** Roadmap item, not yet implemented.
 - **Validated:** Use only when a documented evaluation protocol and evidence support the claim.
 
-4. Check dependency/model licenses and repository license before claiming reuse or redistribution rights.
-5. Separate PHIE-owned independent engineering from client engagements and commissioned work.
-6. State known limitations and distinguish implemented, experimental, deferred, and planned capabilities.
-7. Re-check repository contents, Git history, issues, screenshots, CI logs, and release assets before any repository is made public or transferred.
