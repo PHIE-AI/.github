@@ -38,9 +38,9 @@ A Windows-native research workbench for fingerprint corpus management, image int
 ### Medical Imaging AI Research Workbench
 **Status:** Private implementation; overview only pending review.
 
-A patient-centric, anatomy- and modality-independent research platform for medical imaging. The documented v0.8.0 baseline includes DICOM/NIfTI/NRRD ingestion, patient/study registry, 2D/MPR and 3D visualization, algorithm and workflow catalogues, research evaluation, domain packages, and security/operations features.
+A patient-centric, anatomy- and modality-independent research platform for medical imaging. Core capabilities include DICOM, NIfTI, and NRRD ingestion, a patient and study registry, 2D/MPR and 3D visualization, an extensible algorithm and workflow ecosystem, and research evaluation tools across domain packages.
 
-**Limitations:** The repository explicitly describes the platform as research-only, not a clinical diagnostic or treatment system. Pixel-level PHI OCR redaction is not implemented; plugin execution is not an OS-level container sandbox; job execution is single-node; and deformable registration has engineering/synthetic verification rather than clinical validation. These limitations must accompany any detailed public technical description.
+**Disclaimer:** This platform is strictly for research use and is not clinically validated, diagnostically ready, or a medical device. It must not be used for clinical diagnosis, treatment, or patient-care decisions.
 
 ### Ambient Clinical Intelligence Platform
 **Status:** Private implementation; overview only pending review.

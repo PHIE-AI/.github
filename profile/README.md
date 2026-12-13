@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/phie-logo.png" alt="PHIE — Palm Hills Innovations & Executions" width="180" />
+</p>
+
 # PHIE — Palm Hills Innovations & Executions
 
 > **Turning structured intelligence into execution-ready AI platforms across industries.**  
@@ -6,6 +10,8 @@
 PHIE engineers complete AI systems—not isolated models. We combine domain knowledge, multimodal perception, grounded generative models, contextual reasoning, and workflow execution to solve applied problems.
 
 ## What We Engineer
+
+![PHIE Architectural Pillars](../assets/phie-pillars.png)
 
 ### 1. Knowledge Modeling & Structured Intelligence
 Ontologies, knowledge graphs, semantic schemas, document intelligence, engineering data extraction, entity resolution, and domain-aware information models.
@@ -18,6 +24,14 @@ Graph inference, retrieval-augmented generation (RAG), GraphRAG, hybrid retrieva
 
 ### 4. Decision Automation & Execution
 Forecasting, analytical workflows, advisory orchestration, quality evaluation, operational intelligence, human review, and controlled execution systems.
+
+## System Architecture
+
+PHIE platforms follow a layered architecture connecting knowledge modeling, multimodal generative models, contextual reasoning, and decision automation with human-in-the-loop feedback.
+
+<p align="center">
+  <img src="../assets/phie-architecture.png" alt="PHIE System Architecture" width="560" />
+</p>
 
 ## Engineering Domains
 
